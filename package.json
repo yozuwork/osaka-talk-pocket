@@ -1,0 +1,11 @@
+{
+  "name": "osaka-talk-pocket",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "gh-pages --dist site --dotfiles"
+  },
+  "devDependencies": {
+    "gh-pages": "6.3.0"
+  }
+}
